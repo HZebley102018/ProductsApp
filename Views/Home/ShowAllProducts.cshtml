@@ -1,0 +1,80 @@
+﻿@model IEnumerable<ProductsApp.Models.ProductViewModel>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FormattedPrice)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Description)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FormattedDateTime)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ImageUrl)
+            </th>
+            <th>
+                Thumbnails
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FormattedEstimatedTax)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FormattedPrice)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Description)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FormattedDateTime)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ImageUrl)
+            </td>
+            <td>
+                @if(!string.IsNullOrEmpty(item.ImageUrl))
+                {
+                    <img src="/images/@item.ImageUrl" alt="Product Image" width="140px" onerror="this.onerror=null;this.src='/images/image_not_available.jpeg';"/>
+                }
+                else
+                {
+                        <span>No image available</span>
+                 }
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FormattedEstimatedTax)
+            </td>
+            <td>
+                    <div class="btn-group" role="group">
+                        @Html.ActionLink("Edit", "ShowUpdateProductForm", new { id = item.Id }, new { @class = "btn btn-warning" })
+                        @Html.ActionLink("Details", "ShowProduct", new { id = item.Id }, new { @class = "btn btn-info" })
+                        @Html.ActionLink("Delete", "DeleteProduct", new { id = item.Id }, new {@class = "btn btn-danger", onclick = "return confirm('Are you sure you want to delete this product?'); "})
+                    </div>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

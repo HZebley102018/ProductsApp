@@ -1,0 +1,282 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\services\\productdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:services\\productdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\views\\home\\showupdateproductform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:views\\home\\showupdateproductform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\wwwroot\\js\\formhandler.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:wwwroot\\js\\formhandler.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\views\\home\\showallproductsgrid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:views\\home\\showallproductsgrid.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\views\\home\\_productcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:views\\home\\_productcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\wwwroot\\js\\modalhandler.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:wwwroot\\js\\modalhandler.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\views\\home\\showcreateproductform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:views\\home\\showcreateproductform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\models\\productmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:models\\productmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:models\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|c:\\users\\harleeschool\\source\\repos\\productsapp\\models\\iproductmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C011288-0489-74EA-DFD3-B49E48BAC7BB}|ProductsApp.csproj|solutionrelative:models\\iproductmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductDAO.cs",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Services\\ProductDAO.cs",
+              "RelativeDocumentMoniker": "Services\\ProductDAO.cs",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Services\\ProductDAO.cs",
+              "RelativeToolTip": "Services\\ProductDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T13:31:07.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-10T13:06:26.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Services\\ProductService.cs",
+              "RelativeToolTip": "Services\\ProductService.cs",
+              "ViewState": "AgIAABwAAAAAAwAAAAATwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T13:11:09.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAIQAAABAJjMzM3MvwJ0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T13:09:05.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "modalHandler.js",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\wwwroot\\js\\modalHandler.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\modalHandler.js",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\wwwroot\\js\\modalHandler.js",
+              "RelativeToolTip": "wwwroot\\js\\modalHandler.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-14T23:52:53.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ShowUpdateProductForm.cshtml",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Views\\Home\\ShowUpdateProductForm.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\ShowUpdateProductForm.cshtml",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Views\\Home\\ShowUpdateProductForm.cshtml",
+              "RelativeToolTip": "Views\\Home\\ShowUpdateProductForm.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-15T00:29:18.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShowAllProductsGrid.cshtml",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Views\\Home\\ShowAllProductsGrid.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\ShowAllProductsGrid.cshtml",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Views\\Home\\ShowAllProductsGrid.cshtml",
+              "RelativeToolTip": "Views\\Home\\ShowAllProductsGrid.cshtml",
+              "ViewState": "AgIAAAAAAABoNDMzMzP7vyQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T19:36:27.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "formHandler.js",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\wwwroot\\js\\formHandler.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\formHandler.js",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\wwwroot\\js\\formHandler.js",
+              "RelativeToolTip": "wwwroot\\js\\formHandler.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-15T00:48:06.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAEAAAAA+v////8QwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T13:24:46.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ProductCard.cshtml",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Views\\Home\\_ProductCard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\_ProductCard.cshtml",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Views\\Home\\_ProductCard.cshtml",
+              "RelativeToolTip": "Views\\Home\\_ProductCard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T19:34:38.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ShowCreateProductForm.cshtml",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Views\\Home\\ShowCreateProductForm.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\ShowCreateProductForm.cshtml",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Views\\Home\\ShowCreateProductForm.cshtml",
+              "RelativeToolTip": "Views\\Home\\ShowCreateProductForm.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T13:23:16.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAACGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-09T19:42:49.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IProductMapper.cs",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Models\\IProductMapper.cs",
+              "RelativeDocumentMoniker": "Models\\IProductMapper.cs",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Models\\IProductMapper.cs",
+              "RelativeToolTip": "Models\\IProductMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:47:42.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Models\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "Models\\ProductDTO.cs",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Models\\ProductDTO.cs",
+              "RelativeToolTip": "Models\\ProductDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:38:49.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductMapper.cs",
+              "DocumentMoniker": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Models\\ProductMapper.cs",
+              "RelativeDocumentMoniker": "Models\\ProductMapper.cs",
+              "ToolTip": "C:\\Users\\HarleeSchool\\source\\repos\\ProductsApp\\Models\\ProductMapper.cs",
+              "RelativeToolTip": "Models\\ProductMapper.cs",
+              "ViewState": "AgIAAEwAAACAemZmZiYvwB0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T12:35:46.928Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

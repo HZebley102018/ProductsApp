@@ -1,0 +1,86 @@
+﻿@model ProductsApp.Models.ProductViewModel
+
+@{
+    Layout = null;
+}
+
+<h4>Update</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="UpdateProduct" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Id" class="control-label"></label>
+                <input type ="hidden" asp-for="Id" class="form-control" /> 
+                <span asp-validation-for="Id" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Name" class="control-label"></label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Price" class="control-label"></label>
+                <input asp-for="Price" class="form-control" />
+                <span asp-validation-for="Price" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group">
+                <label asp-for="Description" class="control-label"></label>
+                <input asp-for="Description" class="form-control" />
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+            <input type="hidden" asp-for="CreatedAt" />
+            <div class="form-group">
+                <label asp-for="FormattedDateTime" class="control-label"></label>
+                <input asp-for="FormattedDateTime" class="form-control" readonly/>
+                <span asp-validation-for="FormattedDateTime" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ImageFile" class="control-label"></label>
+                <input asp-for="ImageFile" type="file" class="form-control-file" id="ImageFile" />
+                <span asp-validation-for="ImageFile" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ImageUrl" class="control-label">Select Existing Image</label>
+                <select asp-for="ImageUrl" class="form-control" id="ImageUrl" >
+                <option value="">-- Select an image --</option>
+                @foreach (var image in ViewBag.Images as List<string>)
+                {
+                    <option value="@image">@image</option>
+                }
+            </select>
+            <span asp-validation-for="ImageUrl" class="text-danger"></span>
+        </div>
+            
+        <div class="form-group">
+            <label asp-for="FormattedEstimatedTax" class="control-label"></label>
+            <input asp-for="FormattedEstimatedTax" class="form-control" readonly />
+            <span asp-validation-for="FormattedEstimatedTax" class="text-danger"></span>
+        </div>
+        <div class="form-group">
+            <input type="submit" value="Update" class="btn btn-primary" />
+        </div>
+    </form>
+</div>
+</div>
+
+@*<div>
+    <a asp-action="Index">Back to List</a>
+</div>*@
+
+@section Scripts {
+    <script src="~/js/productForm.js"></script>
+    <script>
+        $(document).ready(function ()
+        {
+            var taxRate = '@ViewBag.TaxRate';
+            initializeForm(taxRate);
+            
+        });
+    </script>
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
